@@ -1,7 +1,7 @@
 name: Release assets
 on:
   push:
-    branches: ['main', 'ci/**']
+    branches: ['main', 'kicad10', 'ci/**']
     tags: ['v*', 'rev*']
   pull_request:
   workflow_dispatch:
